@@ -1,0 +1,36 @@
+Resumen de la arquitectura
+Esta aplicación de tienda online sigue una arquitectura modular bien organizada:
+
+ui.js: Maneja toda la interfaz de usuario y las interacciones visuales
+
+cart.js: Gestiona la lógica del carrito de compras y el almacenamiento local
+
+api.js: Se encarga de las comunicaciones con la API externa
+
+main.js: Coordina todos los módulos y establece los event listeners
+
+El flujo de datos es claro:
+
+La aplicación carga los productos desde la API
+
+Los usuarios pueden buscar, filtrar y ordenar productos
+
+Los productos se pueden agregar al carrito con diferentes cantidades
+
+El carrito persiste en el almacenamiento local del navegador
+
+La interfaz se actualiza dinámicamente según las acciones del usuario
+
+Este código demuestra buenas prácticas de desarrollo como:
+
+Separación de responsabilidades
+
+Uso de módulos ES6
+
+Manipulación eficiente del DOM
+
+Manejo de errores
+
+Persistencia de datos
+
+Interfaz de usuario responsiva
